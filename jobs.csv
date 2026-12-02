@@ -1,0 +1,13 @@
+title,company,location,skills,description
+Generative AI Engineer,TechNova Labs,Hyderabad,"python, llm, prompt engineering, langchain, rag, gemini, git","Build LLM based applications using prompt engineering, RAG pipelines and the Gemini API for enterprise clients."
+Machine Learning Engineer,DataSpark,Bengaluru,"python, machine learning, scikit-learn, pandas, numpy, sql, git","Develop and deploy machine learning models for prediction and classification problems using Python."
+Data Analyst,InsightWorks,Vijayawada,"sql, excel, power bi, python, data visualization, statistics","Analyze business data, create dashboards and present insights to stakeholders."
+NLP Engineer,LinguaAI,Chennai,"python, nlp, transformers, hugging face, deep learning, pytorch","Work on text classification, named entity recognition and language models for conversational systems."
+Python Developer,CodeCraft,Pune,"python, flask, rest api, mysql, git, docker","Develop backend services and REST APIs using Python and Flask."
+Computer Vision Engineer,VisionAI,Bengaluru,"python, opencv, deep learning, tensorflow, computer vision, numpy","Build image and video analysis solutions using OpenCV and deep learning models."
+Full Stack Developer,WebSphere,Hyderabad,"javascript, react, node.js, mongodb, html, css, git","Create responsive web applications using React and Node.js."
+AI Automation Specialist,AutoFlow,Remote,"n8n, python, rest api, openai, prompt engineering, llm","Design AI powered workflow automation using n8n and large language model APIs."
+Cloud Engineer,SkyNet Systems,Mumbai,"aws, docker, linux, python, git, azure","Manage cloud infrastructure, containers and CI/CD pipelines."
+Business Intelligence Developer,MetricsHub,Gurugram,"sql, tableau, power bi, excel, data analysis, mysql","Build BI reports and data models for decision making."
+Data Scientist,QuantEdge,Bengaluru,"python, machine learning, statistics, pandas, data visualization, deep learning","Apply statistical modelling and machine learning to solve business problems."
+Prompt Engineer,PromptWorks,Remote,"prompt engineering, llm, chatgpt, gemini, python, nlp","Design, test and optimise prompts and evaluation sets for large language model products."

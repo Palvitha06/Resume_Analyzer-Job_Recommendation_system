@@ -1,0 +1,22 @@
+Ananya Rao
+Email: ananya.rao@example.com | Phone: 9876543210
+
+Objective
+Final year ECE student seeking a role in Generative AI and Python development.
+
+Education
+B.Tech in Electronics and Communication Engineering, 2023 - 2027, CGPA 8.4
+
+Skills
+Python, SQL, Pandas, NumPy, Machine Learning, Prompt Engineering, Gemini, LLM, Git, GitHub, Streamlit, Communication, Teamwork
+
+Projects
+Built a chatbot using Gemini API and Streamlit that answered 150+ student queries.
+Developed a sales dashboard using Pandas and Power BI to analyze monthly data.
+Implemented an image classifier with OpenCV and Keras reaching 91% accuracy.
+
+Internship
+Completed a Generative AI and Prompt Engineering internship, where I designed prompts and automated workflows with n8n.
+
+Certifications
+Google Cloud Generative AI Learning Path
